@@ -1,5 +1,5 @@
 """
-LAST UPDATED: December 31, 2026
+LAST UPDATED: January 01, 2027
 
 Metadata for each of the United States Census Bureau
 American Community Survey's datasets.
